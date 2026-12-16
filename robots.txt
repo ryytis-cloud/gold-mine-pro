@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gold-mine-pro.onrender.com/sitemap.xml
