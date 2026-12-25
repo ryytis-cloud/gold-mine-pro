@@ -15,3 +15,7 @@ Atskira GitHub saugykla tarp prieinamų nerasta. Ankstesnė ataskaita: V11.6, RM
 
 ## Atviri klausimai
 Originalūs grafikos failai; visų šakų failų inventorius; RM Ride ir Estimate archyvai; diegimų būklė; realūs testai; atskiri projektų tęsinio dokumentai. Inventorizacija nebaigta. Šis registras yra laikinas bendras indeksas, ne kitų projektų kodo perkėlimas.
+
+## Papildoma patikra 2026-12-25
+GitHub rekursiniai medžiai netrumpinti: RM Ride main 12 įrašų, 10 failų, įskaitant RM_RIDE_V026-1.zip, demo.py, pricing.py, routing.py, tris testų failus ir CI. Archyvas rastas, turinys dar nepatikrintas. RM Market standalone 198 medžio įrašai, DB, krepšelio optimizavimo, kainų palyginimo, paieškos, atsarginių kopijų, CI ir testų failai. GOLD MINE PRO main 9 failai; atskiro originalaus grafikos failo nėra.
+Render: RM Market pilot srv-dcm3mp6k1f9s73cnb730 live commit e531ad17266a9c2d3628e96ade8da727603011fe 2026-12-25 10:27 UTC; commit aprašyme 1000 kontrolinių krepšelio optimizavimo atvejų, rezultatai nepatikrinti. GOLD MINE PRO srv-dcgr6slbedkc73c9c6v0 live commit dee50384f05ac1d0d95e2edb0f0b623efd5ed009 15:03 UTC, design-lab paskelbtas. Live statusas nėra funkcijų testas. Kitų dviejų projektų Render paslaugų šiame workspace nerasta. Inventorizacija tęsiama.
