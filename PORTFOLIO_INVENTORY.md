@@ -25,3 +25,6 @@ RM Market standalone HEAD 0d0b4580f66b8fae9ea2ad7e315773a234204bc5, naujesnis u�
 
 ## RM Ride ZIP patikra
 Iš GitHub gautas RM_RIDE_V026-1.zip (51302 baitai), perskaitytas ZIP centrinis katalogas. Jame yra pilot.py ir test_pilot.py, server.py, accounts.py, dispatch.py, rides.py, routing.py, reservations.py, payment_gateway.py, finance.py, admin_api.py, schema.sql, demo.html, pilot.html ir kiti moduliai bei testai. Trūkstami CI failai archyve rasti. Archyvo failų turinys, CRC ir testų veikimas dar nepatikrinti; archyvas neišskleistas į repo. Kitas veiksmas: saugiai išskleisti atskiroje šakoje ir paleisti testus, neperrašant main.
+
+## Bibliotekos archyvų patikra
+Bibliotekos metaduomenų sąraše rastas /RM_ESTIMATE_PRO_V11_6_BETA.zip (file_0000000023548210b802f0e241d8cea4). Originalūs baitai atgauti: 323673 baitai, 132 ZIP įrašai, Python zipfile.testzip() grąžino None (CRC klaidų nėra). Rasti Python ir JS testų failai. Testai dar nepaleisti. Bibliotekoje taip pat rastos RM Ride V01–V026 kopijos, RM Market v0.1 ZIP, ankstesnės Estimate kopijos ir Gold Mine Pro V3 svetainės įrašas. Ride bibliotekos ZIP materializacija atmesta dėl prieigos; GitHub kopijos centrinis katalogas patikrintas anksčiau. Originali Gold Mine grafika dar neatgauta.
