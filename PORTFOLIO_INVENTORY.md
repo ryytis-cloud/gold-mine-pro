@@ -22,3 +22,6 @@ Render: RM Market pilot srv-dcm3mp6k1f9s73cnb730 live commit e531ad17266a9c2d362
 
 ## CI ir versijų patikra
 RM Market standalone HEAD 0d0b4580f66b8fae9ea2ad7e315773a234204bc5, naujesnis už Render live e531ad17266a9c2d3628e96ade8da727603011fe. Naujausias CI 51770627888 success, paskutiniai penki success. HEAD pridėjo pristatymo slenksčius ir pradinį manifestą. RM Ride HEAD 3126c378402ff9c63e34c35b06d671b02903d288; paskutiniai penki CI failure. Run 51781231810: Verify source is present failure, Run tests skipped. Workflow reikalauja pilot.py ir test_pilot.py, kurių nėra main medyje; patikrinti ZIP prieš taisant. GOLD MINE PRO Actions runs 0. Jokie testai šios inventorizacijos metu nebuvo naujai paleisti. 
+
+## RM Ride ZIP patikra
+Iš GitHub gautas RM_RIDE_V026-1.zip (51302 baitai), perskaitytas ZIP centrinis katalogas. Jame yra pilot.py ir test_pilot.py, server.py, accounts.py, dispatch.py, rides.py, routing.py, reservations.py, payment_gateway.py, finance.py, admin_api.py, schema.sql, demo.html, pilot.html ir kiti moduliai bei testai. Trūkstami CI failai archyve rasti. Archyvo failų turinys, CRC ir testų veikimas dar nepatikrinti; archyvas neišskleistas į repo. Kitas veiksmas: saugiai išskleisti atskiroje šakoje ir paleisti testus, neperrašant main.
