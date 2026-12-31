@@ -1,2 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://gold-mine-pro.onrender.com/</loc></url><url><loc>https://gold-mine-pro.onrender.com/information.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://gold-mine-pro.onrender.com/</loc></url>
+  <url><loc>https://gold-mine-pro.onrender.com/guide.html</loc></url>
+  <url><loc>https://gold-mine-pro.onrender.com/worlds.html</loc></url>
+  <url><loc>https://gold-mine-pro.onrender.com/collection.html</loc></url>
+  <url><loc>https://gold-mine-pro.onrender.com/information.html</loc></url>
+</urlset>

@@ -18,3 +18,6 @@ index.html — V2.7; v3-preview.html — atskiras V3 mechanikos prototipas; desi
 
 ## Darbo taisyklės
 Vienas aktyvus etapas. Jokio funkcijų plėtimo iki paleidimo. Saugoti originalius grafikos failus ir kodą GitHub; prieš pakeitimus fiksuoti versiją. Baigtu laikyti tik patikrintą etapą. Kiekvieno darbo bloko pabaigoje atnaujinti šį dokumentą su įrodymais, testais ir kliūtimis. Mokamų paslaugų neužsakyti be savininko sutikimo. Nepainioti įrašyto kodo su paskelbta versija.
+
+## 2026-12-31 — AdSense kokybės taisymas
+Oficialioje paskyroje patvirtintas atmetimas „Menkavertis turinys“; ads.txt autorizuotas. Esama V2.7 mechanika, saugojimo raktai, grafika, analitikos pasirinkimas ir V3 prototipai palikti nepakeisti. Pridėti originalūs LT/EN guide.html, worlds.html, collection.html, bendra navigacija, atnaujintas sitemap.xml. Patikra: 5 HTML puslapiai, 63 vidinių nuorodų ir svetainės žemėlapio patikros, JS sintaksė praėjo. Vietinio Chromium binarinis failas neprieinamas, todėl realus naršyklės bei mobiliųjų įrenginių testas kol kas nepatvirtintas. Pakartotinė AdSense paraiška nepateikta; reklamos ir mokamos paslaugos neaktyvuotos. Toliau: patikrinti viešai įdiegtą turinį, užbaigti V3 ir realius įrenginių bandymus, patikrinti privatumo/consent reikalavimus, prieš pakartotinę paraišką įvertinti kokybę ir tikrą auditorijos įsitraukimą.
